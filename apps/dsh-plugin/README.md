@@ -26,7 +26,7 @@
 | --- | --- | --- |
 | **0.2.0-beta.3** | **0.6.11** | Windows 11 x64、DSH **0.2.2-rc.5** |
 
-[查看发布与下载](https://github.com/ximizhou/convenient_window_free/releases/tag/dsh-v0.2.0-beta.3) · [项目首页](../../README.zh-CN.md) · [反馈问题](https://github.com/ximizhou/convenient_window_free/issues/new/choose)
+[查看发布与下载](https://github.com/ximizhou/convenient_window_free/releases/tag/dsh-v0.2.0-beta.3) · [项目首页](../../README.md) · [反馈问题](https://github.com/ximizhou/convenient_window_free/issues/new/choose)
 
 ## 安装
 
